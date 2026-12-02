@@ -1,0 +1,26 @@
+version: "3.1.1"
+display_name: 保标·低空经济招采天眼
+display_name_en: Low-Altitude Economy Procurement Radar
+short_description: 检索低空经济相关无人机货品、飞行服务、监管系统与基础设施招采线索。
+description: 检索低空经济相关无人机货品、巡检/飞行服务、低空监管系统及配套基础设施采购意向和招标公告，默认全国近30天第1页10条；保留原文来源并按货品、服务、系统/工程分类，不将政策宣传或一般产业项目等同于采购商机。
+default_prompt: 使用 $low-altitude-economy-procurement-radar 查询低空经济相关采购线索，默认全国近30天第1页10条，区分货品、服务、系统和基础设施，保留来源。
+examples_zh:
+- 查全国近30天低空经济相关招采线索，先看第1页，按无人机货品、运营服务、监管系统和基础设施分类并保留原文链接。
+- 查湖南近30天无人机巡查巡检采购，区分设备采购、飞行服务和平台建设，列出公告披露的资格及截止信息，未核实的标待核验。
+- 分析江苏近6个月低空经济相关招标与采购意向，说明检索词、样本页数和低空相关性依据，排除仅有政策或产业宣传的项目。
+examples_en:
+- Find nationwide low-altitude economy procurement leads from the past 30 days, starting
+  with page one; classify goods, services, systems, and infrastructure and preserve
+  source links.
+- Find Hunan drone patrol and inspection procurements from the past 30 days; distinguish
+  equipment, flight services, and platform projects, and flag unverified eligibility
+  or deadlines.
+- Analyze low-altitude economy tenders and procurement intentions in Jiangsu over
+  the past six months, disclosing keywords, sampled pages, and relevance evidence
+  while excluding policy-only publicity.
+interface:
+  display_name: 保标·低空经济招采天眼
+  short_description: 检索低空经济相关无人机货品、飞行服务、监管系统与基础设施招采线索。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $low-altitude-economy-procurement-radar 查询低空经济相关采购线索，默认全国近30天第1页10条，区分货品、服务、系统和基础设施，保留来源。
